@@ -6,11 +6,11 @@
 ### 👩‍💻 About Me
 
 - 🎓 **B.Sc. in Science**, Al-Azhar University (2024)
-- 🤖 Former **AI Engineer (Remote)** – worked on real-world ML systems
-- 🧠 Background in **Computer Vision & RAG systems**
-- 🚀 Currently focusing on **AI Automation & MLOps**
-- 🌍 Comfortable working in  in **English & Arabic**
-- 📍 Based in **Cairo, Egypt**
+- Former **AI Engineer (Remote)** – worked on real-world ML systems
+-  Background in **Computer Vision & RAG systems**
+-  Currently focusing on **AI Automation & MLOps**
+-  Comfortable working in  in **English & Arabic**
+-  Based in **Cairo, Egypt**
 
 ---
 
@@ -46,15 +46,15 @@
 
 ---
 
-### 🚀 Featured Project
+###  Featured Project
 
-#### 🧠 Mini-RAG (Retrieval-Augmented Generation System)
+####  Mini-RAG (Retrieval-Augmented Generation System)
 
 A **modular, lightweight, production-ready RAG backend** built with **FastAPI**, supporting multiple vector databases and containerized deployment.
 
 **Highlights:**
 - 🔗 End-to-end **RAG pipeline**
-- 🧠 **PostgreSQL + pgvector** or **Qdrant**
+-   **PostgreSQL + pgvector** or **Qdrant**
 - ⚡ Clean **FastAPI backend**
 - 🐳 **Dockerized deployment**
 - 📊 **Prometheus & Grafana** monitoring
